@@ -1,0 +1,5 @@
+numpy
+pandas
+plotly
+streamlit
+nelson_siegel_svensson

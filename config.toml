@@ -1,0 +1,3 @@
+[theme]
+# PRISM brand colour (from the logo). Light/dark base is left to the user's system setting.
+primaryColor = "#0098db"
